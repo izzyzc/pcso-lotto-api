@@ -159,6 +159,7 @@ async function fetchResultsForDate(dateStr) {
   const url = `${BASE_URL}/${dateStr}`;
   let html;
   try {
+    await new Promise(r => setTimeout(r, 1000)); // pause 1 second between page loads
     const res = await axios.get(url, { headers: HEADERS, timeout: 20000 });
     html = res.data;
   } catch (err) {
