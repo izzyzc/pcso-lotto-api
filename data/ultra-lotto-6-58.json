@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-08",
+    "numbers": [
+      "03",
+      "23",
+      "47",
+      "42",
+      "45",
+      "13"
+    ],
+    "jackpot": "Php 678,166,091.70",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-12-06",
+    "numbers": [
+      "31",
+      "34",
+      "29",
+      "21",
+      "38",
+      "02"
+    ],
+    "jackpot": "Php 663,937,539.49",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-12-04",
+    "numbers": [
+      "26",
+      "17",
+      "07",
+      "47",
+      "32",
+      "51"
+    ],
+    "jackpot": "Php 649,030,883.29",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-12-01",
+    "numbers": [
+      "42",
+      "37",
+      "24",
+      "33",
+      "20",
+      "39"
+    ],
+    "jackpot": "Php 632,290,637.16",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-11-29",
+    "numbers": [
+      "12",
+      "56",
+      "03",
+      "29",
+      "36",
+      "39"
+    ],
+    "jackpot": "Php 618,062,093.27",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-11-27",
+    "numbers": [
+      "18",
+      "13",
+      "06",
+      "07",
+      "05",
+      "45"
+    ],
+    "jackpot": "Php 603,583,822.68",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-11-24",
+    "numbers": [
+      "25",
+      "31",
+      "39",
+      "11",
+      "32",
+      "21"
+    ],
+    "jackpot": "Php 588,407,563.78",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-11-22",
     "numbers": [
       "05",
@@ -26,6 +124,20 @@
     "jackpot": "Php 563,290,295.70",
     "winners": "0",
     "source": "lottomatik.com API"
+  },
+  {
+    "date": "2026-11-17",
+    "numbers": [
+      "51",
+      "56",
+      "30",
+      "20",
+      "29",
+      "34"
+    ],
+    "jackpot": "Php 549,576,298.64",
+    "winners": "0",
+    "source": "lottomatik.com"
   },
   {
     "date": "2026-11-15",
