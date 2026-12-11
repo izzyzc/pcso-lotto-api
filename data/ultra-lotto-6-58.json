@@ -896,6 +896,20 @@
     "source": "pcsolotto.org API"
   },
   {
+    "date": "2026-07-10",
+    "numbers": [
+      "18",
+      "58",
+      "41",
+      "35",
+      "46",
+      "02"
+    ],
+    "jackpot": "Php 128,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-07-07",
     "numbers": [
       50,
@@ -908,6 +922,34 @@
     "jackpot": "Php 128,000,000",
     "winners": "0",
     "source": "pcsolotto.org API"
+  },
+  {
+    "date": "2026-07-05",
+    "numbers": [
+      "16",
+      "38",
+      "47",
+      "49",
+      "33",
+      "46"
+    ],
+    "jackpot": "Php 128,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-07-03",
+    "numbers": [
+      "15",
+      "25",
+      "54",
+      "27",
+      "08",
+      "56"
+    ],
+    "jackpot": "Php 128,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
   },
   {
     "date": "2026-06-30",

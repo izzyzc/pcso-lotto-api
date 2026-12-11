@@ -910,6 +910,20 @@
     "source": "pcsolotto.org API"
   },
   {
+    "date": "2026-07-04",
+    "numbers": [
+      "06",
+      "05",
+      "25",
+      "12",
+      "23",
+      "08"
+    ],
+    "jackpot": "Php 10,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-07-02",
     "numbers": [
       29,
