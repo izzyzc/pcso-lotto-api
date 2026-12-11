@@ -1162,6 +1162,48 @@
     "source": "pcsolotto.org API"
   },
   {
+    "date": "2026-04-27",
+    "numbers": [
+      "06",
+      "04",
+      "05",
+      "27",
+      "34",
+      "11"
+    ],
+    "jackpot": "Php 45,568,562.29",
+    "winners": "2",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-04-24",
+    "numbers": [
+      "41",
+      "15",
+      "38",
+      "11",
+      "33",
+      "43"
+    ],
+    "jackpot": "Php 41,679,165.33",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-04-22",
+    "numbers": [
+      "10",
+      "37",
+      "11",
+      "43",
+      "18",
+      "15"
+    ],
+    "jackpot": "Php 37,882,594.88",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-04-17",
     "numbers": [
       "41",
