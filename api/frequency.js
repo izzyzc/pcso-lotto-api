@@ -12,6 +12,15 @@ const GAME_FILES = {
   "Lotto 6/42": { file: "lotto-6-42.json", max: 42 },
 };
 
+// A real draw has 6 numeric values ("07", "7" or 7). "No draw" entries are skipped.
+function isRealDraw(r) {
+  return (
+    Array.isArray(r?.numbers) &&
+    r.numbers.length === 6 &&
+    r.numbers.every(n => /^\d+$/.test(String(n).trim()))
+  );
+}
+
 export default async function handler(req, res) {
   try {
     const { game, limit } = req.query;
@@ -25,13 +34,15 @@ export default async function handler(req, res) {
       return res.status(404).json({ error: "No data file found for " + game });
     }
 
-    const results = JSON.parse(fs.readFileSync(filePath, "utf-8"));
+    const allResults = JSON.parse(fs.readFileSync(filePath, "utf-8"));
+    const results = allResults.filter(isRealDraw);
 
-    // Count frequency of each number
+    // Count frequency of each number. Number() so "07", "7" and 7 all count the same.
     const freqMap = {};
     results.forEach(draw => {
       draw.numbers.forEach(num => {
-        freqMap[num] = (freqMap[num] || 0) + 1;
+        const n = Number(num);
+        freqMap[n] = (freqMap[n] || 0) + 1;
       });
     });
 
@@ -40,15 +51,19 @@ export default async function handler(req, res) {
     for (let i = 1; i <= gameConfig.max; i++) {
       freqArray.push({
         number: i.toString(),
-        count: freqMap[i.toString()] || 0,
+        count: freqMap[i] || 0,
       });
     }
 
-    // Sort descending
-    freqArray.sort((a, b) => b.count - a.count);
+    // Sort descending by count (ties: lower number first)
+    freqArray.sort((a, b) => b.count - a.count || Number(a.number) - Number(b.number));
 
-    const top = limit ? freqArray.slice(0, parseInt(limit)) : freqArray;
-    const bottom = limit ? freqArray.slice(-parseInt(limit)) : freqArray;
+    // Ignore a missing or invalid limit instead of returning empty lists
+    const n = parseInt(limit, 10);
+    const hasLimit = Number.isInteger(n) && n > 0;
+
+    const top = hasLimit ? freqArray.slice(0, n) : freqArray;
+    const bottom = hasLimit ? freqArray.slice(-n) : freqArray;
 
     return res.status(200).json({
       game,
