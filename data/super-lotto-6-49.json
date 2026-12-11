@@ -1176,6 +1176,20 @@
     "source": "pcsolotto.org API"
   },
   {
+    "date": "2026-05-26",
+    "numbers": [
+      "10",
+      "49",
+      "30",
+      "21",
+      "48",
+      "45"
+    ],
+    "jackpot": "Php 25,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-05-24",
     "numbers": [
       33,
