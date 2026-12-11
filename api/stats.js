@@ -39,8 +39,8 @@ export default function handler(req, res) {
     // total draws
     const draws = results.length;
 
-    // latest result 
-    const latest = results[results.length - 1];
+    // latest result (by date, regardless of file order)
+    const latest = results.reduce((a, b) => (b.date > a.date ? b : a));
 
     // frequency count
     const freqMap = {};
