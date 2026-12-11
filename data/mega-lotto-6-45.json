@@ -686,6 +686,104 @@
     "source": "lottomatik.com API"
   },
   {
+    "date": "2026-08-14",
+    "numbers": [
+      "29",
+      "34",
+      "32",
+      "09",
+      "38",
+      "19"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-08-12",
+    "numbers": [
+      "25",
+      "37",
+      "11",
+      "26",
+      "02",
+      "22"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-08-10",
+    "numbers": [
+      "39",
+      "27",
+      "37",
+      "19",
+      "23",
+      "05"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-08-07",
+    "numbers": [
+      "12",
+      "06",
+      "21",
+      "32",
+      "25",
+      "03"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-08-05",
+    "numbers": [
+      "02",
+      "11",
+      "29",
+      "31",
+      "28",
+      "06"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-08-03",
+    "numbers": [
+      "27",
+      "29",
+      "34",
+      "08",
+      "32",
+      "36"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "1",
+    "source": "lottomatik.com"
+  },
+  {
+    "date": "2026-07-31",
+    "numbers": [
+      "05",
+      "08",
+      "29",
+      "12",
+      "38",
+      "31"
+    ],
+    "jackpot": "Php 15,000,000.00",
+    "winners": "0",
+    "source": "lottomatik.com"
+  },
+  {
     "date": "2026-07-29",
     "numbers": [
       22,
